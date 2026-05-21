@@ -1,5 +1,9 @@
 @import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100;200;300;400;500;600;700;800;900&display=swap");
 
+/*
+Global styles
+*/
+
 * {
     margin: 0;
     padding: 0;
@@ -37,7 +41,6 @@ p {
     font-size: 16px;
     color: #465b52;
     margin: 15px 0 20px 0;
-
 }
 
 .section-p1 {
@@ -50,7 +53,7 @@ p {
 
 button.normal {
     font-size: 14px;
-    font-weight: 600px;
+    font-weight: 600;
     padding: 15px 30px;
     color: #000;
     background-color: #fff;
@@ -123,657 +126,474 @@ body {
     color: #088178;
 }
 
-.header-list-nav ul li a:hover::after,
-.header-list-nav ul li a.active::after {
-    content: "";
-    width: 30%;
-    height: 2px;
-    background: #088178;
-    position: absolute;
-    bottom: -4px;
-    left: 20px;
-}
-
-/* hero section styles */
-
-#hero {
-    background-image: url('../images/hero4.png');
-    width: 100%;
-    height: 100vh;
-    background-size: cover;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
-    padding: 0 80px;
-}
-
-#hero h4 {
-    padding-bottom: 15px;
-    font-size: 40px;
-}
-
-#hero h2 {
-    font-size: 70px;
-
-}
-
-#hero h1 {
+.header-list-nav ul li a:hover {
     color: #088178;
-    font-size: 70px;
-
+    padding-bottom: 1em;
+    border-bottom: 2px solid #088178;
 }
-
-#hero button {
-    background-color: transparent;
-    background-image: url(../images/button.png);
+.hero-unit{
+    background-image: url("../images/hero4.png");
+    background-size: cover;
+    background-position: center;
     background-repeat: no-repeat;
-    background-size: cover;
-    width: 260px;
-    height: 60px;
-    border: 0;
-    cursor: pointer;
-    font-size: 20px;
-    font-weight: 700;
+
+    height: 100vh;
+    width: 100%;
+
+    position: relative;
+}
+.hero-text{
+    position: absolute;
+    top: 50%;
+    left: 80px;
+    transform: translateY(-50%);
+}
+
+.hero-text h1{
     color: #088178;
-    padding: 14px 65px 14px 65px;
+    font-size:55px;
 }
 
-/* feature section styles */
+.hero-text h2{
+    font-size: 55px;
+}
 
-#features {
+.hero-text h4{
+    color: #fff;
+    font-size:35px;
+}
+
+.hero-text p{
+    margin: 15px 0;
+}
+.hero-text button{
+    background-image: url("../images/button.png");
+    background-color: transparent;
+    background-repeat: no-repeat;
+    background-size: contain;
+
+    width: 220px;
+    height: 60px;
+
+    border: none;
+    cursor: pointer;
+
     display: flex;
+    justify-content: center;
     align-items: center;
-    justify-content: space-around;
 }
 
-#features .f-box {
+.hero-text button a{
+    text-decoration: none;
+    color: #088178;
+    font-size: 16px;
+    font-weight: 700;
+}
+.shop-btn{
+    background-image: url("../images/button.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+
+    width: 220px;
+    height: 60px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    color: #088178;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.features{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+
+    padding: 40px 80px;
+    gap: 20px;
+}
+
+.feature-box{
     width: 180px;
     text-align: center;
-    padding: 25px 15px;
-    box-shadow: 20px 20px 34px rgba(0, 0, 0, 0.03);
+
     border: 1px solid #cce7d0;
-    border-radius: 5px;
-    margin: 15px 0;
-    transition: box-shadow 0.3s;
+    border-radius: 8px;
+
+    padding: 25px 15px;
+    cursor: pointer;
+
+    box-shadow: 20px 20px 34px rgba(0,0,0,0.03);
+
+    transition: 0.3s ease;
 }
 
-#features .f-box:hover {
-    box-shadow: 10px 10px 54px rgba(0, 0, 0, 0.2);
+.feature-box:hover{
+    box-shadow: 10px 10px 54px rgba(70,62,221,0.1);
 }
 
-#features .f-box img {
+.feature-box img{
     width: 100%;
     margin-bottom: 10px;
 }
 
-#features .f-box h6 {
+.feature-box h6{
     display: inline-block;
+
     padding: 9px 8px 6px 8px;
-    line-height: 1;
-    font-size: 14px;
+
     border-radius: 4px;
-    color: #088178;
+
     background-color: #fddde4;
+    color: #088178;
+
+    font-size: 14px;
 }
 
-#features .f-box:nth-child(2) h6 {
-    background-color: #cdebbc;
-}
 
-#features .f-box:nth-child(3) h6 {
-    background-color: #d1e8f2;
-}
+/* Featured Products */
 
-#features .f-box:nth-child(4) h6 {
-    background-color: #cdd4f8;
-}
-
-#features .f-box:nth-child(5) h6 {
-    background-color: #f6dbf6;
-}
-
-#features .f-box:nth-child(6) h6 {
-    background-color: #fff2e5;
-}
-
-/* feature section styles */
-
-.product-section .pro-collection {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    margin: 0 60px;
-}
-
-.product-section h1,
-.product-section p {
+#product1{
     text-align: center;
 }
 
-.product-section .product-card {
-    width: 280px;
-    border: 1px solid #ebebeb;
-    padding: 13px;
-    margin-bottom: 30px;
+#product1 .pro-container{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    flex-wrap: wrap;
+}
+
+#product1 .pro{
+    width: 23%;
+    min-width: 250px;
+    padding: 10px 12px;
+    border: 1px solid #cce7d0;
     border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 20px 20px 30px rgba(0,0,0,0.02);
+    margin: 15px 0;
+    transition: 0.2s ease;
     position: relative;
-    box-shadow: 20px 20px 30px rgba(0, 0, 0, 0.02);
-    transition: box-shadow 0.2s;
 }
 
-.product-section .product-card:hover {
-    box-shadow: 20px 20px 30px rgba(0, 0, 0, 0.06);
+#product1 .pro:hover{
+    box-shadow: 20px 20px 30px rgba(0,0,0,0.06);
 }
 
-.product-section .product-card img {
+#product1 .pro img{
     width: 100%;
-    border-radius: 25px;
+    border-radius: 20px;
 }
 
-.product-section .product-card span {
-    color: #969696;
-    font-weight: 500;
-    line-height: 30px;
+#product1 .pro .des{
+    text-align: start;
+    padding: 10px 0;
 }
 
-.product-section .product-card h4 {
-    font-size: 18px;
-    color: rgb(41, 41, 41);
+#product1 .pro .des span{
+    color: #606063;
+    font-size: 12px;
 }
 
-.product-section .product-card .stars {
-    color: #e6ae2c;
-    padding: 6px 0;
+#product1 .pro .des h5{
+    padding-top: 7px;
+    color: #1a1a1a;
+    font-size: 14px;
 }
 
-.product-section .product-card .price {
+#product1 .pro .des i{
+    font-size: 12px;
+    color: rgb(243,181,25);
+}
+
+#product1 .pro .des h4{
+    padding-top: 7px;
+    font-size: 15px;
+    font-weight: 700;
     color: #088178;
-    padding: 4px 0;
 }
 
-.product-section .product-card .buy-icon {
-    color: #088178;
-    background-color: #c7e9e75e;
-    padding: 15px;
+#product1 .pro .cart{
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
     border-radius: 50px;
+    background-color: #e8f6ea;
+    color: #088178;
+    border: 1px solid #cce7d0;
     position: absolute;
+    bottom: 20px;
     right: 10px;
-    bottom: 10px;
 }
+/* Banner Section */
 
-/* off banner section styles */
-
-#off-banner {
-    background-image: url(../images/banner/b2.jpg);
-    background-size: cover;
+#banner{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url("../images/banner/b2.jpg");
     width: 100%;
     height: 40vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-}
-
-#off-banner h4 {
-    color: #eaebf0;
-}
-
-#off-banner h2 {
-    color: #eaebf0;
-    padding: 20px 0;
-}
-
-/* banners section styles */
-
-#banners {
-    margin: 0 60px;
-}
-
-#banners h2,
-h4,
-span {
-    color: rgb(248, 248, 248);
-}
-
-#banners .big-banners {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-#banners .big-banners div {
-    min-width: 580px;
-    margin: 15px;
-    height: 300px;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
-    padding: 25px;
     background-size: cover;
-    backdrop-filter: blur(8%);
+    background-position: center;
 }
 
-#banners .big-banners button {
-    margin-top: 20px;
-    padding: 12px 20px;
+#banner h4{
+    color: #fff;
     font-size: 16px;
-    font-weight: 500;
-    background-color: transparent;
-    color: rgb(248, 248, 248);
-    border: 1px solid rgb(248, 248, 248);
-    cursor: pointer;
-    transition: 0.3s ease;
 }
 
-#banners .big-banners div:hover button {
-    background-color: #088178;
-    border: 1px solid #088178;
-}
-
-#banners .big-banners-1 {
-    background-image: url(../images/banner/b17.jpg);
-}
-
-#banners .big-banners-2 {
-    background-image: url(../images/banner/b10.jpg);
-}
-
-#banners .small-banners-1 {
-    background-image: url(../images/banner/b7.jpg);
-}
-
-#banners .small-banners-2 {
-    background-image: url(../images/banner/b4.jpg);
-}
-
-#banners .small-banners-3 {
-    background-image: url(../images/banner/b18.jpg);
-}
-
-#banners .small-banners {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-#banners .small-banners div {
-    min-width: 370px;
-    height: 200px;
-    margin: 15px;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
-    padding: 25px;
-    background-size: cover;
-}
-
-#banners .small-banners h2 {
-    font-size: 25px;
-}
-
-#banners .small-banners h5 {
-    color: #771818;
-}
-
-/* newsletter section styles */
-
-#newsletter {
-    background-image: url(../images/banner/b14.png);
-    background-repeat: no-repeat;
-    background-position: 180px;
-    background-color: #041e42;
-    height: 160px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 75px;
-}
-
-#newsletter .newsletter-text h3 {
-    color: white;
+#banner h2{
+    color: #fff;
     font-size: 30px;
-    padding: 0 0 15px 0;
+    padding: 10px 0;
 }
 
-#newsletter .newsletter-text h5 {
-    color: rgb(151, 151, 151);
-    font-size: 17px;
+#banner h2 span{
+    color: #ef3636;
 }
 
-#newsletter .newsletter-text h5 span {
-    color: rgb(216, 182, 29);
-}
-
-#newsletter .form input {
-    padding: 20px;
-    width: 350px;
-    height: 56px;
-    background-color: #d1d0d0;
-    border-radius: 6px 0 0 6px;
-    font-size: 18px;
-
+#banner .normal{
+    font-size: 14px;
+    font-weight: 600;
+    padding: 15px 30px;
+    color: #000;
+    background-color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
     border: none;
     outline: none;
-    margin-right: -4px;
-    margin-top: 1px;
+    transition: 0.2s;
 }
 
-#newsletter .form button {
-    margin-left: 0;
-    padding: 20px;
-    border: none;
-    width: 120px;
+#banner .normal:hover{
+    background: #088178;
+    color: #fff;
+}
+/* ===== Banner Boxes ===== */
+
+#banner-boxes{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 40px 80px;
+}
+
+/* Common Banner Style */
+
+#banner-boxes .banner{
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px;
+    margin-bottom: 20px;
+}
+
+/* Top 2 Large Banners */
+
+#banner-boxes .big-banner{
+    width: 48%;
+    height: 50vh;
+}
+
+/* Bottom 3 Small Banners */
+
+#banner-boxes .small-banner{
+    width: 31%;
+    height: 30vh;
+}
+
+/* Background Images */
+
+.banner1{
+    background-image: url("../images/banner/b17.jpg");
+}
+
+.banner2{
+    background-image: url("../images/banner/b10.jpg");
+}
+
+.banner3{
+    background-image: url("../images/banner/b7.jpg");
+}
+
+.banner4{
+    background-image: url("../images/banner/b4.jpg");
+}
+
+.banner5{
+    background-image: url("../images/banner/b18.jpg");
+}
+
+/* Text Styling */
+
+#banner-boxes h4{
+    color: #fff;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+#banner-boxes h2{
+    color: #fff;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+#banner-boxes p{
+    color: #fff;
+    font-size: 14px;
+    padding: 10px 0;
+}
+
+#banner-boxes h3{
+    color: #ff4d4d;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* Button */
+
+#banner-boxes button{
+    padding: 10px 18px;
+    border: 1px solid #fff;
+    background: transparent;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#banner-boxes button:hover{
     background-color: #088178;
-    color: white;
-    font-size: 17px;
-    border-radius: 0 6px 6px 0;
+    border-color: #088178;
+}
+/* ================= NEWSLETTER ================= */
+
+#newsletter{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    background-image: url("img/banner/b14.png");
+    background-repeat: no-repeat;
+    background-position: 20% 30%;
+    background-color: #041e42;
+
+    padding: 40px 80px;
+}
+
+#newsletter h4{
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+}
+
+#newsletter p{
+    font-size: 14px;
+    font-weight: 600;
+    color: #818ea0;
+}
+
+#newsletter p span{
+    color: #ffbd27;
+}
+
+#newsletter .form{
+    display: flex;
+    width: 40%;
+}
+
+#newsletter input{
+    height: 3.125rem;
+    padding: 0 1.25rem;
+    font-size: 14px;
+    width: 100%;
+    border: 1px solid transparent;
+    outline: none;
+    border-radius: 4px 0 0 4px;
+}
+
+#newsletter button{
+    background-color: #088178;
+    color: #fff;
+    white-space: nowrap;
+
+    border: none;
+    padding: 0 25px;
+    border-radius: 0 4px 4px 0;
     cursor: pointer;
 }
 
-/* footer section styles */
 
-#footer {
+
+/* ================= FOOTER ================= */
+
+footer{
     display: flex;
-    align-items: flex-start;
+    flex-wrap: wrap;
     justify-content: space-between;
-    padding: 75px;
-    background-color: #ececec;
+
+    padding: 40px 80px;
 }
 
+footer .col{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
 
+footer .logo{
+    margin-bottom: 30px;
+}
 
-#footer p,
-#footer a {
-    color: rgb(109, 109, 109);
+footer h4{
+    font-size: 14px;
+    padding-bottom: 20px;
+}
+
+footer p{
+    font-size: 13px;
+    margin: 0 0 8px 0;
+}
+
+footer a{
+    font-size: 13px;
     text-decoration: none;
+    color: #222;
+    margin-bottom: 10px;
 }
 
-#footer a:hover {
+footer .follow{
+    margin-top: 20px;
+}
+
+footer .follow i{
+    color: #465b52;
+    padding-right: 4px;
+    cursor: pointer;
+}
+
+footer .install .row img{
+    border: 1px solid #088178;
+    border-radius: 6px;
+}
+
+footer .install img{
+    margin: 10px 0 15px 0;
+}
+
+footer .follow i:hover,
+footer a:hover{
     color: #088178;
-}
-
-#footer .about a {
-    display: block;
-    padding: 8px 0;
-}
-
-#footer .myaccount a {
-    display: block;
-    padding: 8px 0;
-}
-
-#footer .download img {
-    border: 1px solid #08817969;
-    border-radius: 7px;
-}
-
-/*
-Responsive styles
-*/
-@media screen and (max-width: 480px) {
-
-    /*
-    header section responsive styles
-    */
-    #header {
-        flex-direction: column;
-        ;
-    }
-
-    .header-list {
-        margin: 20px 0;
-    }
-
-    .header-list-nav ul li {
-        padding: 0px 10px;
-    }
-
-    #hero {
-
-        height: 40vh;
-        padding: 0 20px;
-        align-items: flex-start;
-        justify-content: center;
-        background-position: top 25% right 30%;
-    }
-
-    #hero h4 {
-        font-size: 20px;
-        padding-bottom: 0;
-    }
-
-    #hero h2 {
-        font-size: 25px;
-        line-height: 25px;
-    }
-
-    #hero h1 {
-        font-size: 40px;
-        line-height: 40px;
-    }
-
-    #features {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-        padding: 20px;
-    }
-
-    #features .f-box {
-        width: 140px;
-        padding: 15px 10px;
-        margin: 0;
-    }
-
-    #features .f-box h6 {
-        font-size: 12px;
-    }
-
-    .product-section {
-        padding: 20px;
-    }
-
-    .product-section h1 {
-        font-size: 28px;
-        line-height: 34px;
-    }
-
-    .product-section p {
-        font-size: 14px;
-    }
-
-    .product-section .pro-collection {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 20px;
-        margin: 0;
-    }
-
-    .product-section .product-card {
-        width: 100%;
-        max-width: 260px;
-        margin-bottom: 0;
-    }
-
-    .product-section .product-card h4 {
-        font-size: 16px;
-    }
-
-    .product-section .product-card .buy-icon {
-        padding: 12px;
-    }
-
-    #off-banner {
-        height: 30vh;
-        padding: 20px;
-        text-align: center;
-        background-position: center;
-    }
-
-    #off-banner h4 {
-        font-size: 16px;
-        line-height: 22px;
-    }
-
-    #off-banner h2 {
-        font-size: 28px;
-        line-height: 34px;
-        padding: 12px 0;
-    }
-
-    #off-banner button {
-        font-size: 14px;
-        padding: 12px 20px;
-    }
-
-    #banners .big-banners {
-        flex-direction: column;
-    }
-
-    #banners .big-banners div {
-        min-width: 400px;
-    }
-
-    #banners .small-banners {
-        flex-direction: column;
-    }
-
-    #newsletter {
-        display: flex;
-        height: 30vh;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        padding: 30px 20px;
-        background-position: center;
-        background-size: cover;
-        text-align: center;
-
-    }
-
-    #newsletter .newsletter-text {
-        margin-bottom: 20px;
-    }
-
-    #newsletter .newsletter-text h3 {
-        font-size: 22px;
-        line-height: 30px;
-        padding-bottom: 10px;
-    }
-
-    #newsletter .newsletter-text h5 {
-        font-size: 14px;
-        line-height: 22px;
-    }
-
-    #newsletter .form {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        width: 100%;
-        gap: 10px;
-    }
-
-    #newsletter .form input {
-        width: 100%;
-        max-width: 320px;
-        height: 45px;
-        padding: 12px;
-        border-radius: 6px;
-        margin: 0;
-        font-size: 14px;
-    }
-
-    #newsletter .form button {
-        width: 100%;
-        max-width: 320px;
-
-        padding: 12px;
-        margin: 0;
-
-        border-radius: 6px;
-        font-size: 15px;
-    }
-
-
-    #footer {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 35px;
-        padding: 30px 20px;
-    }
-
-    #footer .footer-div {
-        width: 100%;
-    }
-
-    #footer .contact {
-        align-items: center;
-        text-align: center;
-    }
-
-    #footer .contact img {
-        margin-bottom: 15px;
-        margin-left: 45px;
-    }
-
-    #footer .address {
-        text-align: center;
-        padding: 10px 0;
-    }
-
-    #footer h3 {
-        font-size: 20px;
-        margin-bottom: 10px;
-    }
-
-    #footer p,
-    #footer a {
-        font-size: 14px;
-        line-height: 24px;
-    }
-
-    #footer .about,
-    #footer .myaccount,
-    #footer .install {
-        align-items: center;
-        text-align: center;
-    }
-
-    #footer .about a,
-    #footer .myaccount a {
-        padding: 6px 0;
-    }
-
-    #footer .socials {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 12px;
-        font-size: 18px;
-    }
-
-    #footer .download {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 10px;
-    }
-
-    .playstore-img {
-        width: 140px;
-    }
-
-    #footer .install img:last-child {
-        width: 100%;
-        max-width: 220px;
-    }
-
-
-
 }
